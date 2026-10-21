@@ -1,0 +1,161 @@
+{
+  "name": "CraftLink Servers",
+  "shortName": "CraftLink",
+  "tagline": "Your world. Your server. Your rules.",
+  "description": "Create and manage Minecraft servers from your Android phone. Bring your worlds, console controls, and server tools together in one place.",
+  "logo": "images/app-icon.png",
+  "siteUrl": "https://class424.github.io/craftlink-site/",
+  "repository": "class424/craftlink-site",
+  "release": {
+    "version": "3.67",
+    "versionCode": 272,
+    "channel": "Public beta",
+    "filename": "CraftLink Servers.apk",
+    "sizeBytes": 130200713,
+    "buildDate": "2026-10-21",
+    "publishedAt": "",
+    "apkUrl": "",
+    "releaseUrl": "",
+    "sha256": "fe1ae2a3dad88e99ec4e3c15f6f5a1220465271cadc53489339d49025f4f326c",
+    "notes": [
+      "Updated beta APK, built and signed with the existing app signing key.",
+      "Corrected Java syntax errors that prevented compilation."
+    ],
+    "knownIssues": [
+      "This beta has not received interactive device testing for this release.",
+      "Server performance depends on your device, network, server version, and installed content."
+    ]
+  },
+  "android": {
+    "minimumVersion": "Android 7.0+",
+    "minimumApi": 24,
+    "architecture": "ARM64 (arm64-v8a)",
+    "requirements": [
+      "An ARM64 Android device running Android 7.0 or later.",
+      "Storage for the APK, bundled runtimes, and your server worlds. Available RAM affects server performance.",
+      "An internet connection for account services and online server features."
+    ],
+    "steps": [
+      "Download the APK to your Android device.",
+      "Open the downloaded file. If Android asks, allow this browser or file manager to install unknown apps.",
+      "Follow the Android installer, then open CraftLink Servers. Review the app\u2019s account and privacy information before creating an account.",
+      "Turn off the temporary install permission afterward. Keep a backup of important worlds before installing beta updates."
+    ]
+  },
+  "features": [
+    {
+      "icon": "server",
+      "title": "A server in your pocket",
+      "description": "Create and manage supported Minecraft Java and Bedrock servers from your Android device.",
+      "detail": "Java & Bedrock",
+      "tone": "blue"
+    },
+    {
+      "icon": "terminal",
+      "title": "Stay in command",
+      "description": "Use the built-in console to read server output and send commands from one place.",
+      "detail": "Built-in console",
+      "tone": "purple"
+    },
+    {
+      "icon": "world",
+      "title": "Make your world yours",
+      "description": "Import and export worlds, and manage compatible mods and plugins for supported server software.",
+      "detail": "Worlds \u00b7 Mods \u00b7 Plugins",
+      "tone": "green"
+    },
+    {
+      "icon": "cloud",
+      "title": "Keep your worlds moving",
+      "description": "Cloud-save coordination helps you move between devices. Finish saving on the hosting phone before switching.",
+      "detail": "Cloud-save coordination",
+      "tone": "blue"
+    },
+    {
+      "icon": "network",
+      "title": "Bring your friends along",
+      "description": "A public tunneling connection helps players reach the server running on your phone.",
+      "detail": "Playit.gg tunneling",
+      "tone": "purple"
+    },
+    {
+      "icon": "users",
+      "title": "Share with intention",
+      "description": "Eligible plans support additional server capacity, forks, and permission-controlled access for invited users.",
+      "detail": "Plan-dependent features",
+      "tone": "green"
+    }
+  ],
+  "about": "CraftLink Servers brings server creation, console controls, and cloud-save coordination to Android. Choose supported server software, configure your world, and manage it from your phone. Hosting requires a compatible device and a reliable network; performance varies with your setup.",
+  "pricingNote": "The beta APK download is free. Optional paid features are displayed in the app. Minecraft game ownership and third-party software rights are separate.",
+  "screenshots": [],
+  "previewLabels": [
+    "Server dashboard",
+    "Live console",
+    "World management"
+  ],
+  "roadmap": [
+    {
+      "stage": "Available",
+      "title": "Explore the public beta",
+      "description": "Download the Android build and explore the documented server-management tools."
+    },
+    {
+      "stage": "Feedback",
+      "title": "Help shape what comes next",
+      "description": "Share reproducible issues and feature ideas with the support community."
+    },
+    {
+      "stage": "To be announced",
+      "title": "The next chapter",
+      "description": "Future features and release dates have not been announced. Updates will appear here."
+    }
+  ],
+  "changelog": [
+    {
+      "version": "3.67",
+      "date": "2026-10-21",
+      "items": [
+        "Corrected trailing Java syntax in the account screen and rebuilt the signed APK.",
+        "Optional tests and post-build verification were not run for this build."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is CraftLink Servers free to download?",
+      "answer": "Yes. The beta APK is free to download. The app has optional paid features, shown inside the app. Minecraft ownership and third-party services have their own requirements."
+    },
+    {
+      "question": "Which Android devices are supported?",
+      "answer": "The current APK targets ARM64 Android devices running Android 7.0 or later. Meeting those requirements does not guarantee every server version or mod will work; performance depends on hardware, memory, storage, and networking."
+    },
+    {
+      "question": "Why does Android ask about unknown apps?",
+      "answer": "The APK is installed outside the Play Store. Android may ask you to permit your browser or file manager to install it. Use the official release asset, review the checksum, and turn the temporary permission off afterward."
+    },
+    {
+      "question": "How do I update without losing my worlds?",
+      "answer": "Back up important worlds and finish pending cloud saves first. Download the new APK and follow Android\u2019s update prompt. Keep using releases signed by the same publisher; beta updates can still have bugs."
+    },
+    {
+      "question": "Where can I report a bug?",
+      "answer": "Use the support community link below. Include the app version, device, Android version, and steps to reproduce. Redact account details, passwords, tokens, and private world information."
+    },
+    {
+      "question": "Is this an official Minecraft app?",
+      "answer": "No. CraftLink Servers is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft."
+    }
+  ],
+  "contact": {
+    "supportUrl": "https://discord.gg/McbH8k6JVN",
+    "issuesUrl": "",
+    "email": ""
+  },
+  "privacy": {
+    "appPolicyUrl": "https://mc-agent-mobile.king954320.workers.dev/privacy",
+    "deletionUrl": "https://mc-agent-mobile.king954320.workers.dev/delete-account",
+    "websiteNotice": "This website has no analytics, advertising, or account forms. It stores only your theme preference in this browser. GitHub processes hosting and download requests under its privacy statement. External support and app services have their own policies."
+  },
+  "disclaimer": "Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft."
+}

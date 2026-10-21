@@ -1,0 +1,16 @@
+{
+  "productionBuild": "passed",
+  "interactionTests": {
+    "passed": 11,
+    "failed": 0
+  },
+  "httpSmoke": "passed",
+  "dependencyAudit": {
+    "knownVulnerabilities": 0
+  },
+  "visualBrowserAudit": "not run: no browser executable available",
+  "deployed": false,
+  "publicApkDownload": "pending: no GitHub Release URL supplied",
+  "screenshots": "illustrations only; real screenshots not supplied",
+  "platform": "Android only"
+}
