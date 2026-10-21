@@ -14,7 +14,9 @@ A static React + Vite + TypeScript site with Tailwind CSS and Lucide icons. No b
 
 The local supplied APK is version **3.67**, versionCode **272**, **130,200,713 bytes**, built **2026-10-21**. Its SHA-256 is recorded in `src/app.config.json`. Metadata was read from the provided APK and release record. A public GitHub release date is deliberately blank until a real release is published.
 
-**The APK is not included in the website or this repository. No GitHub repository, authenticated GitHub connection, or public release asset was supplied.** The download center therefore displays “Release download coming soon” instead of a dead button. Publish the real APK, then synchronize its URL using the instructions below. Do not use a guessed URL. The site has not been deployed yet.
+Website address: **https://class424.github.io/craftlink-site/**. Source repository: **https://github.com/class424/craftlink-site**.
+
+The APK is not included in the website repository. APK publication is pending, so the download center displays “Release download coming soon”. Only enable the download after the account-security issue in the app has been resolved and a corrected signed APK has been published. Do not use a guessed or placeholder download URL.
 
 Actual screenshots are still missing. The supplied phone visuals are explicitly labeled illustrations. The screenshot gallery switches to real captures automatically when configured. The site supports Android only.
 

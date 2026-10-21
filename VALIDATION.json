@@ -9,8 +9,8 @@
     "knownVulnerabilities": 0
   },
   "visualBrowserAudit": "not run: no browser executable available",
-  "deployed": false,
-  "publicApkDownload": "pending: no GitHub Release URL supplied",
+  "publicApkDownload": "pending corrected app release",
   "screenshots": "illustrations only; real screenshots not supplied",
-  "platform": "Android only"
+  "platform": "Android only",
+  "repository": "https://github.com/class424/craftlink-site"
 }
