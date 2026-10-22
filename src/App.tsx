@@ -460,7 +460,7 @@ function Home() {
             </div>
           </div>
           <div className="hero-phone">
-            <Phone />
+            {c.screenshots.length ? <img className="hero-screenshot" src={asset(c.screenshots[0].src)} alt={c.screenshots[0].alt} width="945" height="2048" fetchPriority="high" /> : <Phone />}
           </div>
           <div className="floating-note note-bottom">
             <div className="mini-icon green">

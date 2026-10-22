@@ -10,7 +10,22 @@
   },
   "visualBrowserAudit": "not run: no browser executable available",
   "publicApkDownload": "pending corrected app release",
-  "screenshots": "illustrations only; real screenshots not supplied",
+  "screenshots": 3,
   "platform": "Android only",
-  "repository": "https://github.com/class424/craftlink-site"
+  "repository": "https://github.com/class424/craftlink-site",
+  "screenshotSource": "Publisher files from Download/Screenshot 1, copied without modification",
+  "websiteTests": 11,
+  "hosting": "Cloudflare static assets",
+  "sourceRepositoryVisibility": "private",
+  "liveHomepageStatus": 200,
+  "liveScreenshotStatuses": [
+    200,
+    200,
+    200
+  ],
+  "live404Status": 404,
+  "browserRenderingTested": false,
+  "note": "Live verification used a browser User-Agent; Python urllib default User-Agent is rejected by Cloudflare browser integrity checks.",
+  "version": "3.73",
+  "apkRelease": "https://github.com/class424/craftlink-downloads/releases/tag/v3.73"
 }

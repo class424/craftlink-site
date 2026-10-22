@@ -2255,3 +2255,10 @@ h3 {
 }
 
 .android-download-label {display:flex;align-items:center;gap:10px;color:var(--accent);font-size:.8rem;margin:24px 0;padding:14px;border-radius:8px;background:var(--bg);border:1px solid var(--line)}
+
+/* Real publisher screenshots retain their original proportions and colors. */
+.hero-screenshot { width: min(100%, 284px); height: auto; border-radius: 30px; border: 5px solid #36343e; box-shadow: 0 28px 80px #0008, 0 0 45px #ff913018; }
+.screenshot-button { transition: transform .25s, border-color .25s, box-shadow .25s; }
+.screenshot-button:hover { transform: translateY(-6px); border-color: #ff913070; box-shadow: 0 20px 45px #0003; }
+.screenshot-button img { background: #1b1b24; padding: 12px; }
+@media (prefers-reduced-motion: reduce) { .screenshot-button { transition: none; } .screenshot-button:hover { transform: none; } }

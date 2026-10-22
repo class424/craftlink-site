@@ -1,0 +1,49 @@
+{
+  "worker": "craftlink-site",
+  "url": "https://craftlink-site.king954320.workers.dev/",
+  "assets": 10,
+  "manifest": {
+    "/404.html": {
+      "hash": "5d47a93046db05844f3ebdaa7d110eb9",
+      "size": 1072
+    },
+    "/assets/index-Clnboa9s.js": {
+      "hash": "58f5dc522bc6440586563508c18235d6",
+      "size": 261193
+    },
+    "/assets/index-tgow3egY.css": {
+      "hash": "ab71b70bf5b47e7fdabbd502127be703",
+      "size": 36618
+    },
+    "/images/app-icon.png": {
+      "hash": "e27c7a5ecf6d77f86f6e9ad97d221692",
+      "size": 381784
+    },
+    "/images/screenshots/agent.jpg": {
+      "hash": "492729f63586b3adb3bba6d4c1082849",
+      "size": 338736
+    },
+    "/images/screenshots/servers.jpg": {
+      "hash": "05a9be54319505e8c9e119c2d1524df0",
+      "size": 518790
+    },
+    "/images/screenshots/world-options.jpg": {
+      "hash": "4abfe7026f8feeaa7de61f9a07d04a3a",
+      "size": 511730
+    },
+    "/index.html": {
+      "hash": "552a943ed976e72d84241ce51e0415f6",
+      "size": 2256
+    },
+    "/robots.txt": {
+      "hash": "6b29974bdd4f92128aafbec772d3f2bc",
+      "size": 90
+    },
+    "/sitemap.xml": {
+      "hash": "66ce15286b9cc2a6c226d3782a0e225e",
+      "size": 175
+    }
+  },
+  "deploymentId": "1a6485e3145848a1a9335f4fbcaf73a2",
+  "staticOnly": true
+}

@@ -29,6 +29,7 @@ jobs:
           node-version: "22"
           cache: npm
       - name: Configure Pages
+        if: ${{ !github.event.repository.private }}
         id: pages
         uses: actions/configure-pages@v5
       - run: npm ci
@@ -42,13 +43,15 @@ jobs:
       - run: npm test
       - name: Build production site
         env:
-          BASE_PATH: ${{ steps.pages.outputs.base_path }}/
-          SITE_URL: ${{ steps.pages.outputs.base_url }}/
+          BASE_PATH: ${{ github.event.repository.private && '/' || format('{0}/', steps.pages.outputs.base_path) }}
+          SITE_URL: ${{ github.event.repository.private && 'https://craftlink-site.king954320.workers.dev/' || format('{0}/', steps.pages.outputs.base_url) }}
         run: npm run build
       - uses: actions/upload-pages-artifact@v3
+        if: ${{ !github.event.repository.private }}
         with:
           path: dist
   deploy:
+    if: ${{ !github.event.repository.private }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

@@ -144,3 +144,24 @@ Completed validation: production build passed; 11 interaction tests passed; prod
 Run `npm test` for Android routing, release URL safeguards, APK links, clipboard success/failure, theme, menu, FAQ, gallery, and 404 behavior. Run `npm run build` to typecheck and produce the static deployment.
 
 No browser executable is installed in the supplied Android/Termux environment. DOM interaction tests do not substitute for a visual browser audit. Check the final deployed site at phone/tablet/desktop widths and confirm the actual public release downloads before announcing it. No real-device app testing is claimed.
+
+
+## Private source with free public hosting
+
+The source repository stays private. The public site is hosted at https://craftlink-site.king954320.workers.dev/ using Cloudflare static assets. The GitHub workflow runs build/tests for the private repository; GitHub Pages deployment runs only if the repository is public. No paid GitHub plan is needed for the Cloudflare site.
+
+To publish from this Termux workspace with the existing `cf` CLI login:
+
+```sh
+npm test
+npm run build
+npm run test:smoke
+python3 scripts/publish-cloudflare.py --dry-run
+python3 scripts/publish-cloudflare.py
+```
+
+The publisher reads the existing Cloudflare login in memory and uploads only `dist/`. It does not publish source files or save tokens in the repository. If the login expires, refresh/sign in with `cf auth login` before publishing. Static assets stay within the free limits; no request handler or paid backend is created.
+
+Publisher-supplied screenshots live in `public/images/screenshots/`; captions, alt text, and their order are in `src/app.config.json`. Preserve the original proportions. The full screenshot opens from each gallery card; the first screenshot also appears in the hero.
+
+APK releases belong in the separate public `class424/craftlink-downloads` repository. Upload the signed APK as a prerelease asset and update `release` in `src/app.config.json` with its real download URL, version, file size, date, and SHA-256, then run the checks/build/publish commands above. Keep application and website source out of that download repository.

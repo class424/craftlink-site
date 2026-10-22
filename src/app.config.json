@@ -4,22 +4,26 @@
   "tagline": "Your world. Your server. Your rules.",
   "description": "Create and manage Minecraft servers from your Android phone. Bring your worlds, console controls, and server tools together in one place.",
   "logo": "images/app-icon.png",
-  "siteUrl": "https://class424.github.io/craftlink-site/",
+  "siteUrl": "https://craftlink-site.king954320.workers.dev/",
   "repository": "class424/craftlink-site",
   "release": {
-    "version": "3.67",
-    "versionCode": 272,
+    "version": "3.73",
+    "versionCode": 278,
     "channel": "Public beta",
-    "filename": "CraftLink Servers.apk",
-    "sizeBytes": 130200713,
-    "buildDate": "2026-10-21",
-    "publishedAt": "",
-    "apkUrl": "",
-    "releaseUrl": "",
-    "sha256": "fe1ae2a3dad88e99ec4e3c15f6f5a1220465271cadc53489339d49025f4f326c",
+    "filename": "CraftLink.Servers.apk",
+    "sizeBytes": 130204809,
+    "buildDate": "2026-10-22",
+    "publishedAt": "2026-10-22T14:32:53Z",
+    "apkUrl": "https://github.com/class424/craftlink-downloads/releases/download/v3.73/CraftLink.Servers.apk",
+    "releaseUrl": "https://github.com/class424/craftlink-downloads/releases/tag/v3.73",
+    "sha256": "a4d9f00f11f376043a567006530908184278ddd11134308d88c826345391a8da",
     "notes": [
-      "Updated beta APK, built and signed with the existing app signing key.",
-      "Corrected Java syntax errors that prevented compilation."
+      "Fixed bundled Java argument-file handling for modern mod loaders.",
+      "Selected Forge and NeoForge launch files by installer version; supported legacy Forge JAR launches.",
+      "Preserved working server engines when downloads are incomplete or invalid.",
+      "Repaired missing or empty bundled JVM libraries and retained monitoring for slow startup.",
+      "Unified the charcoal/orange interface and fixed cramped toggle labels.",
+      "Automated checks passed. Full installed-device and multiplayer testing remains outstanding."
     ],
     "knownIssues": [
       "This beta has not received interactive device testing for this release.",
@@ -88,7 +92,23 @@
   ],
   "about": "CraftLink Servers brings server creation, console controls, and cloud-save coordination to Android. Choose supported server software, configure your world, and manage it from your phone. Hosting requires a compatible device and a reliable network; performance varies with your setup.",
   "pricingNote": "The beta APK download is free. Optional paid features are displayed in the app. Minecraft game ownership and third-party software rights are separate.",
-  "screenshots": [],
+  "screenshots": [
+    {
+      "src": "images/screenshots/servers.jpg",
+      "caption": "Your server dashboard",
+      "alt": "CraftLink Servers dashboard showing a Java server, cloud-save status and a locked Bedrock server."
+    },
+    {
+      "src": "images/screenshots/world-options.jpg",
+      "caption": "World options, your way",
+      "alt": "CraftLink world options with weather, player combat, day and night, No Cheating, and saved-world controls."
+    },
+    {
+      "src": "images/screenshots/agent.jpg",
+      "caption": "Your Playit connection",
+      "alt": "CraftLink agent screen showing the offline connection, Start button and claim-link controls."
+    }
+  ],
   "previewLabels": [
     "Server dashboard",
     "Live console",
@@ -112,6 +132,18 @@
     }
   ],
   "changelog": [
+    {
+      "version": "3.73",
+      "date": "2026-10-22",
+      "items": [
+        "Fixed bundled Java argument-file handling for modern mod loaders.",
+        "Selected Forge and NeoForge launch files by installer version; supported legacy Forge JAR launches.",
+        "Preserved working server engines when downloads are incomplete or invalid.",
+        "Repaired missing or empty bundled JVM libraries and retained monitoring for slow startup.",
+        "Unified the charcoal/orange interface and fixed cramped toggle labels.",
+        "Automated checks passed. Full installed-device and multiplayer testing remains outstanding."
+      ]
+    },
     {
       "version": "3.67",
       "date": "2026-10-21",
@@ -155,7 +187,7 @@
   "privacy": {
     "appPolicyUrl": "https://mc-agent-mobile.king954320.workers.dev/privacy",
     "deletionUrl": "https://mc-agent-mobile.king954320.workers.dev/delete-account",
-    "websiteNotice": "This website has no analytics, advertising, or account forms. It stores only your theme preference in this browser. GitHub processes hosting and download requests under its privacy statement. External support and app services have their own policies."
+    "websiteNotice": "This website has no analytics, advertising, or account forms. It stores only your theme preference in this browser. Cloudflare processes website hosting requests and GitHub processes release-download requests under their privacy policies. External support and app services have their own policies."
   },
   "disclaimer": "Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft."
 }
