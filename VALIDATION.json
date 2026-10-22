@@ -27,5 +27,8 @@
   "browserRenderingTested": false,
   "note": "Live verification used a browser User-Agent; Python urllib default User-Agent is rejected by Cloudflare browser integrity checks.",
   "version": "3.73",
-  "apkRelease": "https://github.com/class424/craftlink-downloads/releases/tag/v3.73"
+  "apkRelease": "https://github.com/class424/craftlink-downloads/releases/tag/v3.73",
+  "liveReleaseVersion": "3.73",
+  "liveAssetsVerified": true,
+  "publicApkChecksumVerified": true
 }

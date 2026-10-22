@@ -7,13 +7,13 @@
       "hash": "5d47a93046db05844f3ebdaa7d110eb9",
       "size": 1072
     },
-    "/assets/index-Clnboa9s.js": {
-      "hash": "58f5dc522bc6440586563508c18235d6",
-      "size": 261193
+    "/assets/index-CvYOG6XI.js": {
+      "hash": "0b767cc34ea750d7113d8ca45e508df6",
+      "size": 262296
     },
-    "/assets/index-tgow3egY.css": {
-      "hash": "ab71b70bf5b47e7fdabbd502127be703",
-      "size": 36618
+    "/assets/index-Dww6HiDf.css": {
+      "hash": "db50f0d37d2b292d985e46aea69c1141",
+      "size": 36640
     },
     "/images/app-icon.png": {
       "hash": "e27c7a5ecf6d77f86f6e9ad97d221692",
@@ -32,7 +32,7 @@
       "size": 511730
     },
     "/index.html": {
-      "hash": "552a943ed976e72d84241ce51e0415f6",
+      "hash": "ee3cdf0d5e0c3293f967fd2eeebe4675",
       "size": 2256
     },
     "/robots.txt": {
@@ -44,6 +44,6 @@
       "size": 175
     }
   },
-  "deploymentId": "1a6485e3145848a1a9335f4fbcaf73a2",
+  "deploymentId": "d8228e05ab104858b9ada36d7416cd69",
   "staticOnly": true
 }
